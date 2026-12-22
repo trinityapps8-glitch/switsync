@@ -1,0 +1,2 @@
+# switsync
+bank offline
